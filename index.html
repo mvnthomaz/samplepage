@@ -11,8 +11,8 @@
 
     <script>
       function sendEvent(eventName) {
-        console.log('evento disparado:', eventName);
-        window.dispatchEvent(new CustomEvent(eventName));
+        CentauroChannel.postMessage(eventName);
+        console.log('CentauroChannel.postMessage: ', eventName);
       }
     </script>
   </body>
