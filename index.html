@@ -11,7 +11,8 @@
 
     <script>
       function sendEvent(eventName) {
-        CentauroChannel.postMessage(eventName);
+        window.dispatchEvent(new CustomEvent('message', {'detail': eventName}));
+        //CentauroChannel.postMessage(eventName);
         console.log('CentauroChannel.postMessage: ', eventName);
       }
     </script>
